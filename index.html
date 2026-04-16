@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAP FEST | Córdoba 2026</title>
+  
+  <meta name="description" content="Underground music festival in Córdoba, Spain. 03-06/09/2026.">
+  
+  <!-- Google Fonts: VT323 for Pixel art style, Outfit for bold headings, Roboto for handwritten -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Outfit:wght@400;700;900&family=VT323&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+
+  <nav>
+    <div class="nav-links">
+      <a href="#hero">HOME</a>
+      <a href="#lineup">LINEUP</a>
+      <a href="#merch">MERCH</a>
+      <a href="#info">INFO</a>
+      <a href="#tickets" class="buy-ticket-btn">BUY TICKET</a>
+    </div>
+  </nav>
+
+  <header id="hero" class="section dark">
+    <div class="hero-content reveal">
+      <!-- We will place the user's logo file here -->
+      <img src="assets/logo.png" alt="GAP Fest Logo" class="logo">
+      
+      <p class="subtitle vt323">underground music festival</p>
+      <p class="subtitle vt323">Córdoba > Spain</p>
+
+      <div class="date-badge">
+        <h2 class="vt323">03-06/09/2026</h2>
+      </div>
+    </div>
+    
+    <!-- Parallax decor element -->
+    <div class="parallax-layer bg-graphic">
+      <div class="handwritten hero-notes">  </div>
+    </div>
+
+    <div class="scroll-down">
+      <span>↓</span>
+      <div class="arrow"></div>
+    </div>
+  </header>
+
+  <section id="lineup" class="section neon">
+    <div class="marquee-container">
+      <div class="marquee marquee-primary">
+        <span>Clavero * shego * LAS PETUNIAS * CORTE! * iuky * Teo Planell * GARBÍ * </span>
+        <span>Clavero * shego * LAS PETUNIAS * CORTE! * iuky * Teo Planell * GARBÍ * </span>
+      </div>
+      <div class="marquee marquee-secondary" style="animation-direction: reverse;">
+        <span>La Paloma * Ciutat * Axolotes Mexicanos * Diego 900 * Prison Affair * Aiko el grupo * </span>
+        <span>La Paloma * Ciutat * Axolotes Mexicanos * Diego 900 * Prison Affair * Aiko el grupo * </span>
+      </div>
+    </div>
+
+    <div class="container line-up-grid reveal">
+      <!-- A stylized lineup list matching the poster -->
+      <div class="lineup-block">
+        <h1 class="artist main-artist">Clavero</h1> <span class="asterisk">*</span> <h1 class="artist main-artist">shego</h1>
+      </div>
+      <div class="lineup-block sub-1">
+        <h2 class="artist">LAS PETUNIAS</h2> <span class="asterisk">*</span> <h2 class="artist">CORTE!</h2>
+      </div>
+      <div class="lineup-block sub-2">
+        <h2 class="artist">iuky</h2> <span class="asterisk">*</span> <h2 class="artist">Teo Planell</h2> <span class="asterisk">*</span> <h2 class="artist">GARBÍ</h2>
+      </div>
+      <div class="lineup-block sub-3">
+        <h3 class="artist">La Paloma</h3> <span class="asterisk">*</span> <h3 class="artist">Ciutat</h3>
+      </div>
+      <div class="lineup-block sub-4">
+        <h3 class="artist">Axolotes Mexicanos</h3> <span class="asterisk">*</span> <h3 class="artist">Diego 900</h3>
+      </div>
+      <div class="lineup-block sub-5">
+        <h4 class="artist">Prison Affair</h4> <span class="asterisk">*</span> <h4 class="artist">Aiko el grupo</h4>
+      </div>
+    </div>
+  </section>
+
+  <section id="merch" class="section dark">
+    <div class="container reveal">
+      <h2 class="section-title vt323">MERCH</h2>
+      
+      <div class="merch-showcase">
+        <div class="merch-item">
+          <!-- Merch Image placeholder -->
+          <img src="assets/tshirt.png" alt="GAP Fest Tshirt" class="merch-img float-animation">
+          <div class="merch-tag handwritten">SOLO EN GAP FEST</div>
+          <div class="merch-price vt323">25€</div>
+        </div>
+        <div class="merch-item">
+          <!-- Totebag Image placeholder -->
+          <img src="assets/totebag.png" alt="GAP Fest Totebag" class="merch-img float-animation" style="animation-delay: 1s;">
+          <div class="merch-tag handwritten" style="background: var(--white); color: var(--dark-navy);">TOTEBAG</div>
+          <div class="merch-price vt323">15€</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="info" class="section dark-alt">
+    <div class="container reveal info-container">
+      <div class="info-content">
+        <h2 class="vt323 m-bottom">FESTIVAL DE MÚSICA UNDERGROUND</h2>
+        <p class="handwritten info-desc">en Córdoba, España. Para dar a conocer artistas emergentes locales.</p>
+        <p class="handwritten info-desc">Alejarse de los algoritmos.</p>
+        <div class="vt323 signature small-signature">Nos vemos ahí.</div>
+      </div>
+      <div class="dj-illustration-info">
+         <img src="assets/hero_illustration.png" alt="" class="dj-image float-animation">
+      </div>
+      <div class="info-media">
+        <div class="media-box video-placeholder">
+          <!-- Placeholder for Video -->
+          <div class="media-overlay vt323">VIDEO</div>
+          <video controls poster="assets/video_placeholder.jpg" style="width: 100%; height: 100%; object-fit: cover;">
+            <source src="assets/promo.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="media-box map-placeholder">
+          <!-- Placeholder for Google Maps -->
+          <div class="media-overlay vt323">MAPA</div>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d100780.86749964177!2d-4.858000785160682!3d37.89163270729707!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6cdf2f4b4bdf9f%3A0xc3c5443eeb1ec3d4!2sC%C3%B3rdoba%2C%20Spain!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0; position:relative; z-index:2;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer neon">
+    <div class="footer-content footer-flex">
+      <img src="assets/footer_logo.png" alt="GAP Fest Footer Logo" class="footer-logo">
+      <p class="artist footer-text">CÓRDOBA 2026</p>
+      <div class="social-links">
+        <a href="#" class="social-icon" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.012-3.584.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="YouTube">
+          <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
